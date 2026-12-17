@@ -19,7 +19,6 @@ The sample focuses on textbox validation in an In-Place Editor control and inclu
 - Uses the `[StringLength(10)]` data annotation to restrict input length to a maximum of 10 characters.
 - Displays a custom validation message ("Name is too long") when the character limit is exceeded.
 - Initializes the editor with a default value (`Andrew`) through the model.
-- Includes a standalone Blazor WebAssembly application.
 - Contains a sample weather forecast page that retrieves forecast data from `wwwroot/sample-data/weather.json`.
 
 ## Prerequisites
